@@ -1,11 +1,11 @@
 {
-  "version": "1.365.59",
-  "notes": "v1.365.59 リリース",
-  "pub_date": "2026-11-26T09:21:58.626Z",
+  "version": "1.365.60",
+  "notes": "v1.365.60 リリース",
+  "pub_date": "2026-11-28T17:57:29.749Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSkZVUHlJbTFNaUM0RlA2emRPL2dSVXBXc0JTaldMQnA3bWFEQTRRUGU4eUFpRWJQRktsTnJNeG5OZUowVS90Q0JrNjZBaVFEaENESTBkQTdTZkdwenJsWnIyTzhYcHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Njg1NDg2CWZpbGU6b25lc3QtYXBwXzEuMzY1LjU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjM2NS41OQpLcmVHMkk1R3NKVEptNTlVNHBOVlZmQ1dRN3JzQkZaQVBDVC95RXZqSFY1dWNXVEF5V1hhYk5IT0tVelV4VU9aSmdxSTVnZnppUUtrQWJ6YjFUa0VBdz09Cg==",
-      "url": "https://api.onestapp.com/api/v1/app-update/installer?version=1.365.59"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSkZVUHlJbTFNaUdnOGtjQ09Qdi9IcWtkTTlwZXc1NmIzSnZIZ3RVaVFiL2k1cWtvRU84TEQrVlNETzZsa3prRy9wdGR1SkNTV2NtSnBkUysxVFFZWmhzQnZXVW9BeVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg4OTMyCWZpbGU6b25lc3QtYXBwXzEuMzY1LjYwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjM2NS42MAppUzROWmZYNEoxN2JyVWtuNUpGck1La1IyUnQyWkF4TTNWdlN3c3Z1VDkrVUJOZWlITERNaTVkMWhDU2lCVkRlTVpJZ28yOTl3OFNhZmJrczRnUmdEQT09Cg==",
+      "url": "https://api.onestapp.com/api/v1/app-update/installer?version=1.365.60"
     }
   }
 }
