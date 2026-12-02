@@ -1,20 +1,20 @@
 {
   "stable": {
-    "version": "v1.365.61",
-    "releaseDate": "2026-11-29T16:10:36.689Z",
+    "version": "v1.365.62",
+    "releaseDate": "2026-12-02T07:49:19.949Z",
     "download": {
-      "windows": "https://api.onestapp.com/api/v1/app-update/installer?version=1.365.61",
+      "windows": "https://api.onestapp.com/api/v1/app-update/installer?version=1.365.62",
       "mac": ""
     },
-    "changelog": "v1.365.61 リリース"
+    "changelog": "v1.365.62 リリース"
   },
   "beta": {
-    "version": "v1.365.61",
-    "releaseDate": "2026-11-29T16:10:36.689Z",
+    "version": "v1.365.62",
+    "releaseDate": "2026-12-02T07:49:19.949Z",
     "download": {
-      "windows": "https://api.onestapp.com/api/v1/app-update/installer?version=1.365.61",
+      "windows": "https://api.onestapp.com/api/v1/app-update/installer?version=1.365.62",
       "mac": ""
     },
-    "changelog": "v1.365.61 リリース"
+    "changelog": "v1.365.62 リリース"
   }
 }
